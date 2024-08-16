@@ -15,7 +15,119 @@
       sizes="32x32"
       href="images/favicon-32x32.png"
     />
-    <link rel="stylesheet" href="style.css" />
+   <style>
+body {
+  background-color: rgb(243, 230, 216);
+  padding: 40px 40px 40px 40px;
+  font-family: "Outfit";
+  font-weight: 400px;
+  font-size: 16px;
+  color: hsl(30, 10%, 34%);
+}
+
+.main {
+  padding-left: 40px;
+  border-radius: 1%;
+  width: 1200px;
+  background-color: hsl(208, 100%, 97%);
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.omelette-img {
+  border-radius: 1%;
+  width: 1120px;
+  margin: 0 auto;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+h1,
+h2 {
+  font-family: "Young Serif";
+}
+
+h2 {
+  color: hsl(14, 45%, 36%);
+}
+
+.recipe-title {
+  font-weight: 600px;
+  color: hsl(24, 5%, 18%);
+  margin-bottom: 40px;
+}
+
+p {
+  margin-bottom: 40px;
+}
+
+.prep-time {
+  border-style: solid;
+  border-color: hsl(330, 100%, 98%);
+  box-sizing: border-box;
+  border-radius: 2%;
+  padding-left: 40px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 40px;
+  background-color: hsl(330, 100%, 98%);
+  margin-right: 40px;
+  margin-bottom: 40px;
+}
+
+h3 {
+  color: hsl(332, 51%, 32%);
+}
+
+.prep-time-list {
+  padding-left: 20px;
+}
+
+li {
+  padding-bottom: 10px;
+}
+
+.preptime-list-li {
+  padding-left: 20px;
+}
+
+.bold-text {
+  font-weight: bold;
+}
+
+hr {
+  margin-right: 40px;
+  color: hsl(24, 5%, 18%);
+}
+
+.nutrition {
+  text-align: left;
+  border-bottom: 1px;
+  align-content: center;
+  border-bottom: 1px;
+  margin-left: 400px;
+  width: 200px;
+}
+
+.nutrition tr {
+  padding-bottom: 32px;
+}
+
+.attribution {
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+
+td {
+  color: hsl(14, 45%, 36%);
+  font-weight: bold;
+}
+
+th {
+  font-weight: normal;
+}
+
+   </style>
     <title>Frontend Mentor | Recipe page</title>
   </head>
 
